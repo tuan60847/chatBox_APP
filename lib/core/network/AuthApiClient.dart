@@ -1,47 +1,37 @@
-import 'package:chatappmobile/core/network/retrofit_client.dart';
+import 'package:chatappmobile/features/auth/models/auth_response_model.dart';
 import 'package:chatappmobile/features/auth/models/user_model.dart';
 import 'package:dio/dio.dart';
 
+/// Các hàm ở đây ném DioException ra ngoài để UI hiển thị đúng thông báo lỗi.
 class AuthApiClient {
-  final Dio _dio = RetrofitClient().dio;
+  AuthApiClient(this._dio);
 
-  Future<UserModel?> loginWithApi({
-    String? username,
-    String? email,
+  final Dio _dio;
+
+  Future<AuthResponseModel> login({
+    required String username,
     required String password,
   }) async {
-    try {
-      final Map<String, dynamic> requestBody = {'password': password};
-      if (username != null && username.isNotEmpty) {
-        requestBody['username'] = username;
-      }
-      if (email != null && email.isNotEmpty) {
-        requestBody['email'] = email;
-      }
-      final response = await _dio.post('auth/login', data: requestBody);
-      if (response.statusCode == 200 || response.statusCode == 201) {
-        return UserModel.fromJson(response.data);
-      }
-      return null;
-    } on DioException catch (e) {
-      print("Tầng Api lỗi Dio $e");
-      return null;
-    } catch (e) {
-      print(" [Tầng API Lỗi Hệ Thống]: $e");
-      return null;
-    }
+    final response = await _dio.post(
+      'auth/login',
+      data: {'username': username, 'password': password},
+    );
+    return AuthResponseModel.fromJson(response.data as Map<String, dynamic>);
   }
 
-  Future<UserModel?> getProfile() async {
-    try {
-      final result = await _dio.get('auth/profile');
-      if (result.statusCode == 200 || result.statusCode == 201) {
-        return UserModel.fromJson(result.data);
-      }
-      return null;
-    } catch (e) {
-      print("Loi $e");
-      return null;
-    }
+  Future<void> register({
+    required String username,
+    required String fullName,
+    required String password,
+  }) async {
+    await _dio.post(
+      'auth/register',
+      data: {'username': username, 'fullName': fullName, 'password': password},
+    );
+  }
+
+  Future<UserModel> getProfile() async {
+    final response = await _dio.get('auth/profile');
+    return UserModel.fromJson(response.data as Map<String, dynamic>);
   }
 }

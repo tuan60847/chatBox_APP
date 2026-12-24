@@ -1,13 +1,20 @@
 import 'package:chatappmobile/core/constants/http.dart';
+import 'package:chatappmobile/core/storage/token_storage.dart';
 import 'package:dio/dio.dart';
-import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 
 class RetrofitClient {
   static final RetrofitClient _instance = RetrofitClient._internal();
 
+  factory RetrofitClient() => _instance;
+
   late final Dio _dio;
 
+  /// Được gọi khi một request có token bị server trả 401.
+  void Function()? onUnauthorized;
+
   RetrofitClient._internal() {
+    final tokenStorage = TokenStorage();
+
     _dio = Dio(
       BaseOptions(
         baseUrl: HttpConfig.baseUrl,
@@ -22,27 +29,30 @@ class RetrofitClient {
     _dio.interceptors.add(
       InterceptorsWrapper(
         onRequest: (options, handler) async {
-          const storage = FlutterSecureStorage();
-          String? token = await storage.read(key: "KEY_ACCESS_TOKEN");
+          final token = await tokenStorage.getAccessToken();
           if (token != null && token.isNotEmpty) {
             options.headers['Authorization'] = 'Bearer $token';
-            print("Interceptor Đã đính kèm Token vào Header thành công");
           }
-          return handler.next(options);
+          handler.next(options);
         },
-        onError: (e, handler) {
-          return handler.next(e);
+        onError: (e, handler) async {
+          final hadToken = e.requestOptions.headers.containsKey(
+            'Authorization',
+          );
+          final isLogin = e.requestOptions.path.contains('auth/login');
+          if (e.response?.statusCode == 401 && hadToken && !isLogin) {
+            await tokenStorage.deleteAccessToken();
+            onUnauthorized?.call();
+          }
+          handler.next(e);
         },
       ),
     );
   }
 
-  factory RetrofitClient() => _instance;
-
   Dio get dio => _dio;
 
-  // Dùng cho các request có upload file (tạo/cập nhật hợp đồng, ghi điện
-  // nước, tạo hóa đơn phòng kèm ảnh...).
+  // Dùng cho các request có upload file.
   static Options get uploadOptions => Options(
     sendTimeout: const Duration(seconds: 30),
     receiveTimeout: const Duration(seconds: 30),

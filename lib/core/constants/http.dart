@@ -1,6 +1,9 @@
 class HttpConfig {
-  static const String baseUrl = 'http://192.168.197.218:3000/';
-  //quanlynhatroapi.thientammedical.io.vn/
+  static const String baseUrl = String.fromEnvironment(
+    'API_URL',
+    defaultValue: 'http://192.168.197.218:3000/',
+  );
+
   // Image
-  static const String imageBaseUrl = '$baseUrl/uploads/';
+  static const String imageBaseUrl = '${baseUrl}uploads/';
 }
