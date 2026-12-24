@@ -15,8 +15,7 @@ abstract class BaseModel {
     return int.tryParse(value.toString());
   }
 
-  static String? parseBigInt(dynamic value) =>
-      value == null ? null : value.toString();
+  static String? parseBigInt(dynamic value) => value?.toString();
 
   static bool? parseBool(dynamic value) {
     if (value == null) return null;
@@ -35,4 +34,6 @@ abstract class BaseModel {
     'createdAt': createdAt?.toIso8601String(),
     'updatedAt': updatedAt?.toIso8601String(),
   };
+
+  Map<String, dynamic> toJson();
 }
