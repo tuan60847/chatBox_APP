@@ -23,6 +23,10 @@ class AppColors {
   // Background
   static const Color background = Color(0xFFFFFFFF);
 
+  // Input
+  static const Color inputFill = Color(0xFFF3F2FF);
+  static const Color inputBorder = Color(0xFFE1E1F5);
+
   // Outline
   static const Color outline = Color(0xFF737687);
 

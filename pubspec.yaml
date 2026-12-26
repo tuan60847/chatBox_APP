@@ -45,6 +45,9 @@ dependencies:
   flutter_secure_storage: ^9.0.0
   url_launcher: ^6.3.2
   flutter_svg: ^2.3.4
+  flutter_localizations:
+    sdk: flutter
+  intl: any
 
 dev_dependencies:
   flutter_test:
@@ -68,6 +71,7 @@ flutter:
   # The following line ensures that the Material Icons font is
   # included with your application, so that you can use the icons in
   # the material Icons class.
+  generate: true
   uses-material-design: true
 
   # To add assets to your application, add an assets section, like this:
@@ -89,23 +93,23 @@ flutter:
   fonts:
     - family: Plus Jakarta Sans
       fonts:
-        - asset: assets/fonts/PlusJakartaSans/PlusJakartaSans-Bold.ttf
+        - asset: assets/font/Plus_Jakarta_Sans/PlusJakartaSans-Bold.ttf
           weight: 700
-        - asset: assets/fonts/PlusJakartaSans/PlusJakartaSans-SemiBold.ttf
+        - asset: assets/font/Plus_Jakarta_Sans/PlusJakartaSans-SemiBold.ttf
           weight: 600
 
     - family: Be Vietnam Pro
       fonts:
-        - asset: assets/fonts/BeVietnamPro/BeVietnamPro-Regular.ttf
+        - asset: assets/font/Be_Vietnam_Pro/Be_Vietnam_Pro/BeVietnamPro-Regular.ttf
           weight: 400
-        - asset: assets/fonts/BeVietnamPro/BeVietnamPro-SemiBold.ttf
+        - asset: assets/font/Be_Vietnam_Pro/Be_Vietnam_Pro/BeVietnamPro-SemiBold.ttf
           weight: 600
-        - asset: assets/fonts/BeVietnamPro/BeVietnamPro-Bold.ttf
+        - asset: assets/font/Be_Vietnam_Pro/Be_Vietnam_Pro/BeVietnamPro-Bold.ttf
           weight: 700
 
     - family: Spline Sans Mono
       fonts:
-        - asset: assets/fonts/SplineSansMono/SplineSansMono-Medium.ttf
+        - asset: assets/font/Spline_Sans_Mono/SplineSansMono-Medium.ttf
           weight: 500
   #
   # For details regarding fonts from package dependencies,

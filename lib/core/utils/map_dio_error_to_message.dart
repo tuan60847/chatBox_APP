@@ -1,14 +1,15 @@
+import 'package:chatappmobile/l10n/app_localizations.dart';
 import 'package:dio/dio.dart';
 
-String mapDioErrorToMessage(DioException e) {
+String mapDioErrorToMessage(DioException e, AppLocalizations l10n) {
   if (e.type == DioExceptionType.connectionTimeout ||
       e.type == DioExceptionType.connectionError) {
-    return "Không thể kết nối đến máy chủ, vui lòng thử lại sau!";
+    return l10n.connectionError;
   }
 
   if (e.type == DioExceptionType.receiveTimeout ||
       e.type == DioExceptionType.sendTimeout) {
-    return "Kết nối mạng quá chậm, vui lòng kiểm tra lại đường truyền!";
+    return l10n.slowNetwork;
   }
 
   if (e.type == DioExceptionType.badResponse || e.response != null) {
@@ -25,16 +26,16 @@ String mapDioErrorToMessage(DioException e) {
   final statusCode = e.response?.statusCode;
   switch (statusCode) {
     case 400:
-      return "Dữ liệu yêu cầu không hợp lệ";
+      return l10n.badRequest;
     case 401:
-      return "Phiên làm việc hết hạn, vui lòng đăng nhập lại!";
+      return l10n.sessionExpired;
     case 403:
-      return "Bạn không có quyền thực hiện hành động này!";
+      return l10n.forbidden;
     case 404:
-      return "Không tìm thấy dữ liệu yêu cầu!";
+      return l10n.notFound;
     case 500:
-      return "Hệ thống đang gặp sự cố, vui lòng thử lại sau!";
+      return l10n.serverError;
     default:
-      return "Đã có lỗi xảy ra, vui lòng thử lại sau!";
+      return l10n.unknownError;
   }
 }

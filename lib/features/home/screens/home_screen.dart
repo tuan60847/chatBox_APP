@@ -1,4 +1,5 @@
 import 'package:chatappmobile/features/auth/providers/auth_controller.dart';
+import 'package:chatappmobile/l10n/app_localizations.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -8,21 +9,22 @@ class HomeScreen extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
+    final l10n = AppLocalizations.of(context);
     final user = ref.watch(authControllerProvider).value;
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Trang chủ'),
+        title: Text(l10n.home),
         actions: [
           IconButton(
-            tooltip: 'Đăng xuất',
+            tooltip: l10n.logout,
             icon: const Icon(Icons.logout),
             onPressed: () =>
                 ref.read(authControllerProvider.notifier).logout(),
           ),
         ],
       ),
-      body: Center(child: Text('Xin chào ${user?.fullName ?? ''}')),
+      body: Center(child: Text(l10n.hello(user?.fullName ?? ''))),
     );
   }
 }

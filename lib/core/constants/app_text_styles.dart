@@ -4,6 +4,14 @@ class AppTextStyles {
   AppTextStyles._();
 
   // Headline
+  static const TextStyle headlineLG = TextStyle(
+    fontFamily: 'Plus Jakarta Sans',
+    fontSize: 28,
+    fontWeight: FontWeight.w700,
+    height: 36 / 28,
+    letterSpacing: -0.3,
+  );
+
   static const TextStyle headlineSM = TextStyle(
     fontFamily: 'Plus Jakarta Sans',
     fontSize: 18,

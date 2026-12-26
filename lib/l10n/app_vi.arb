@@ -1,5 +1,65 @@
 {
+  "@@locale": "vi",
   "login": "Đăng nhập",
   "password": "Mật khẩu",
-  "sendMessage": "Gửi tin nhắn"
+  "sendMessage": "Gửi tin nhắn",
+  "email": "Email",
+  "workEmail": "Email công việc",
+  "fullName": "Họ và tên",
+  "confirmPassword": "Xác nhận mật khẩu",
+  "showPassword": "Hiện mật khẩu",
+  "hidePassword": "Ẩn mật khẩu",
+  "loginSubtitle": "Đăng nhập để kết nối cùng đội ngũ",
+  "loggingIn": "Đang đăng nhập...",
+  "forgotPassword": "Quên mật khẩu?",
+  "noAccount": "Chưa có tài khoản?",
+  "registerNow": "Đăng ký ngay",
+  "createAccount": "Tạo tài khoản",
+  "registerSubtitle": "Tham gia không gian làm việc cùng đồng nghiệp",
+  "register": "Đăng ký",
+  "registering": "Đang đăng ký...",
+  "haveAccount": "Đã có tài khoản?",
+  "agreeTerms": "Tôi đồng ý với Điều khoản sử dụng và Chính sách bảo mật của {appName}.",
+  "@agreeTerms": {
+    "placeholders": {
+      "appName": {
+        "type": "String"
+      }
+    }
+  },
+  "mustAgreeTerms": "Bạn cần đồng ý với Điều khoản sử dụng.",
+  "back": "Quay lại",
+  "profileSetupTitle": "Thiết lập hồ sơ",
+  "profileSetupSubtitle": "Hoàn thiện thông tin để đồng nghiệp dễ dàng nhận ra bạn",
+  "choosePhoto": "Chọn ảnh",
+  "uploadAvatar": "Tải ảnh đại diện",
+  "displayName": "Tên hiển thị",
+  "jobTitle": "Chức danh",
+  "finish": "Hoàn tất",
+  "comingSoon": "Tính năng đang được phát triển",
+  "retry": "Thử lại",
+  "cannotConnect": "Không thể kết nối đến máy chủ",
+  "home": "Trang chủ",
+  "logout": "Đăng xuất",
+  "hello": "Xin chào {name}",
+  "@hello": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "requiredField": "Không được để trống",
+  "invalidEmail": "Địa chỉ email chưa đúng định dạng",
+  "weakPassword": "Mật khẩu yếu: cần ít nhất 8 ký tự gồm chữ và số",
+  "passwordMismatch": "Mật khẩu xác nhận không khớp",
+  "wrongCredentials": "Email hoặc mật khẩu không đúng. Vui lòng kiểm tra lại.",
+  "unknownError": "Đã có lỗi xảy ra, vui lòng thử lại sau!",
+  "connectionError": "Không thể kết nối đến máy chủ, vui lòng thử lại sau!",
+  "slowNetwork": "Kết nối mạng quá chậm, vui lòng kiểm tra lại đường truyền!",
+  "badRequest": "Dữ liệu yêu cầu không hợp lệ",
+  "sessionExpired": "Phiên làm việc hết hạn, vui lòng đăng nhập lại!",
+  "forbidden": "Bạn không có quyền thực hiện hành động này!",
+  "notFound": "Không tìm thấy dữ liệu yêu cầu!",
+  "serverError": "Hệ thống đang gặp sự cố, vui lòng thử lại sau!"
 }
