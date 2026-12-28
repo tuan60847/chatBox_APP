@@ -1,4 +1,4 @@
-import 'package:chatappmobile/core/constants/app_collors.dart';
+import 'package:chatappmobile/core/constants/app_colors.dart';
 import 'package:chatappmobile/core/constants/app_constants.dart';
 import 'package:chatappmobile/core/constants/app_text_styles.dart';
 import 'package:chatappmobile/core/utils/map_dio_error_to_message.dart';

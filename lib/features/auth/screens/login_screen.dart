@@ -1,4 +1,4 @@
-import 'package:chatappmobile/core/constants/app_collors.dart';
+import 'package:chatappmobile/core/constants/app_colors.dart';
 import 'package:chatappmobile/core/constants/app_constants.dart';
 import 'package:chatappmobile/core/constants/app_text_styles.dart';
 import 'package:chatappmobile/core/utils/map_dio_error_to_message.dart';
@@ -47,9 +47,10 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
     });
 
     try {
-      await ref
-          .read(authControllerProvider.notifier)
-          .login(_email.text.trim(), _password.text);
+      // await ref
+      //     .read(authControllerProvider.notifier)
+      //     .login(_email.text.trim(), _password.text);
+      await ref.read(authControllerProvider.notifier).loginDemo();
       // Router tự chuyển trang khi đăng nhập thành công.
     } on DioException catch (e) {
       _showError(
@@ -71,9 +72,9 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
 
   void _forgotPassword() {
     final l10n = AppLocalizations.of(context);
-    ScaffoldMessenger.of(context).showSnackBar(
-      SnackBar(content: Text(l10n.comingSoon)),
-    );
+    ScaffoldMessenger.of(
+      context,
+    ).showSnackBar(SnackBar(content: Text(l10n.comingSoon)));
   }
 
   @override
@@ -124,7 +125,9 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                   onTap: _forgotPassword,
                   child: Text(
                     l10n.forgotPassword,
-                    style: AppTextStyles.labelMD.copyWith(color: AppColors.primary),
+                    style: AppTextStyles.labelMD.copyWith(
+                      color: AppColors.primary,
+                    ),
                   ),
                 ),
               ),

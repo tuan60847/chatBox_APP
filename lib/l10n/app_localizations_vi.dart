@@ -160,5 +160,77 @@ class AppLocalizationsVi extends AppLocalizations {
   String get notFound => 'Không tìm thấy dữ liệu yêu cầu!';
 
   @override
-  String get serverError => 'Hệ thống đang gặp sự cố, vui lòng thử lại sau!';
+  String get serverError => 'Máy chủ đang gặp sự cố, vui lòng thử lại sau!';
+
+  @override
+  String get networkConnectionError =>
+      'Không thể kết nối đến máy chủ, vui lòng thử lại sau!';
+
+  @override
+  String get networkTimeoutError =>
+      'Kết nối mạng đã hết thời gian chờ, vui lòng kiểm tra lại đường truyền!';
+
+  @override
+  String get invalidRequest => 'Dữ liệu yêu cầu không hợp lệ';
+
+  @override
+  String get permissionDenied => 'Bạn không có quyền thực hiện hành động này!';
+
+  @override
+  String get dataNotFound => 'Không tìm thấy dữ liệu yêu cầu!';
+
+  @override
+  String get genericError => 'Đã xảy ra lỗi, vui lòng thử lại sau!';
+
+  @override
+  String get teamsComingSoon => 'Đội nhóm: Đang phát triển';
+
+  @override
+  String get callsComingSoon => 'Cuộc gọi: Đang phát triển';
+
+  @override
+  String get teams => 'Đội nhóm';
+
+  @override
+  String get calls => 'Cuộc gọi';
+
+  @override
+  String get profile => 'Cá nhân';
+
+  @override
+  String get seen => 'Đã xem';
+
+  @override
+  String get sent => 'Đã gửi';
+
+  @override
+  String get missingAccessToken => 'Máy chủ không trả về access token.';
+
+  @override
+  String get featureNotSupported => 'Tính năng chưa được hỗ trợ';
+
+  @override
+  String get selectMembers => 'Chọn thành viên';
+
+  @override
+  String get searchByNameOrRole => 'Tìm theo tên hoặc vai trò...';
+
+  @override
+  String teamMembers(int count) {
+    return 'Thành viên đội ngũ ($count)';
+  }
+
+  @override
+  String confirmCreateGroup(int count) {
+    return 'Xác nhận tạo nhóm ($count)';
+  }
+
+  @override
+  String get startConversation => 'Bắt đầu trò chuyện';
+
+  @override
+  String get activeNow => 'Đang hoạt động';
+
+  @override
+  String get createConversationFailed => 'Không tạo được cuộc trò chuyện';
 }

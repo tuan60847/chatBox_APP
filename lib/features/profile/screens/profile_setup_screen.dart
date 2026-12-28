@@ -1,4 +1,4 @@
-import 'package:chatappmobile/core/constants/app_collors.dart';
+import 'package:chatappmobile/core/constants/app_colors.dart';
 import 'package:chatappmobile/core/constants/app_text_styles.dart';
 import 'package:chatappmobile/core/utils/validators.dart';
 import 'package:chatappmobile/features/auth/providers/auth_controller.dart';

@@ -1,4 +1,4 @@
-import 'package:chatappmobile/core/constants/app_collors.dart';
+import 'package:chatappmobile/core/constants/app_colors.dart';
 import 'package:chatappmobile/core/constants/app_constants.dart';
 import 'package:chatappmobile/core/router/app_router.dart';
 import 'package:chatappmobile/l10n/app_localizations.dart';

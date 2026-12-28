@@ -160,5 +160,78 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get serverError =>
-      'The system is having problems, please try again later!';
+      'The server is experiencing problems, please try again later!';
+
+  @override
+  String get networkConnectionError =>
+      'Cannot connect to the server, please try again later!';
+
+  @override
+  String get networkTimeoutError =>
+      'The network connection timed out, please check your connection!';
+
+  @override
+  String get invalidRequest => 'Invalid request data';
+
+  @override
+  String get permissionDenied =>
+      'You do not have permission to perform this action!';
+
+  @override
+  String get dataNotFound => 'The requested data was not found!';
+
+  @override
+  String get genericError => 'Something went wrong, please try again later!';
+
+  @override
+  String get teamsComingSoon => 'Teams: Coming soon';
+
+  @override
+  String get callsComingSoon => 'Calls: Coming soon';
+
+  @override
+  String get teams => 'Teams';
+
+  @override
+  String get calls => 'Calls';
+
+  @override
+  String get profile => 'Profile';
+
+  @override
+  String get seen => 'Seen';
+
+  @override
+  String get sent => 'Sent';
+
+  @override
+  String get missingAccessToken => 'The server did not return an access token.';
+
+  @override
+  String get featureNotSupported => 'This feature is not supported yet.';
+
+  @override
+  String get selectMembers => 'Chọn thành viên';
+
+  @override
+  String get searchByNameOrRole => 'Tìm theo tên hoặc vai trò...';
+
+  @override
+  String teamMembers(int count) {
+    return 'Thành viên đội ngũ ($count)';
+  }
+
+  @override
+  String confirmCreateGroup(int count) {
+    return 'Xác nhận tạo nhóm ($count)';
+  }
+
+  @override
+  String get startConversation => 'Bắt đầu trò chuyện';
+
+  @override
+  String get activeNow => 'Đang hoạt động';
+
+  @override
+  String get createConversationFailed => 'Không tạo được cuộc trò chuyện';
 }

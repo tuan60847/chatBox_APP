@@ -1,3 +1,4 @@
+
 {
   "@@locale": "en",
   "login": "Login",
@@ -47,5 +48,44 @@
   "sessionExpired": "Your session has expired, please log in again!",
   "forbidden": "You do not have permission to do this!",
   "notFound": "The requested data was not found!",
-  "serverError": "The system is having problems, please try again later!"
+  "serverError": "The system is having problems, please try again later!",
+  "networkConnectionError": "Cannot connect to the server, please try again later!",
+  "networkTimeoutError": "The network connection timed out, please check your connection!",
+  "invalidRequest": "Invalid request data",
+  "sessionExpired": "Your session has expired, please log in again!",
+  "permissionDenied": "You do not have permission to perform this action!",
+  "dataNotFound": "The requested data was not found!",
+  "serverError": "The server is experiencing problems, please try again later!",
+  "genericError": "Something went wrong, please try again later!",
+  "teamsComingSoon": "Teams: Coming soon",
+  "callsComingSoon": "Calls: Coming soon",
+  "teams": "Teams",
+  "calls": "Calls",
+  "profile": "Profile",
+  "seen": "Seen",
+  "sent": "Sent",
+  "missingAccessToken": "The server did not return an access token.",
+  "featureNotSupported": "This feature is not supported yet.",
+  "selectMembers": "Chọn thành viên",
+  "searchByNameOrRole": "Tìm theo tên hoặc vai trò...",
+  "teamMembers": "Thành viên đội ngũ ({count})",
+  "@teamMembers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "confirmCreateGroup": "Xác nhận tạo nhóm ({count})",
+  "@confirmCreateGroup": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "startConversation": "Bắt đầu trò chuyện",
+  "activeNow": "Đang hoạt động",
+  "createConversationFailed": "Không tạo được cuộc trò chuyện"
+
 }

@@ -1,3 +1,4 @@
+
 {
   "@@locale": "vi",
   "login": "Đăng nhập",
@@ -61,5 +62,44 @@
   "sessionExpired": "Phiên làm việc hết hạn, vui lòng đăng nhập lại!",
   "forbidden": "Bạn không có quyền thực hiện hành động này!",
   "notFound": "Không tìm thấy dữ liệu yêu cầu!",
-  "serverError": "Hệ thống đang gặp sự cố, vui lòng thử lại sau!"
+  "serverError": "Hệ thống đang gặp sự cố, vui lòng thử lại sau!",
+  "networkConnectionError": "Không thể kết nối đến máy chủ, vui lòng thử lại sau!",
+  "networkTimeoutError": "Kết nối mạng đã hết thời gian chờ, vui lòng kiểm tra lại đường truyền!",
+  "invalidRequest": "Dữ liệu yêu cầu không hợp lệ",
+  "sessionExpired": "Phiên làm việc hết hạn, vui lòng đăng nhập lại!",
+  "permissionDenied": "Bạn không có quyền thực hiện hành động này!",
+  "dataNotFound": "Không tìm thấy dữ liệu yêu cầu!",
+  "serverError": "Máy chủ đang gặp sự cố, vui lòng thử lại sau!",
+  "genericError": "Đã xảy ra lỗi, vui lòng thử lại sau!",
+  "teamsComingSoon": "Đội nhóm: Đang phát triển",
+  "callsComingSoon": "Cuộc gọi: Đang phát triển",
+  "teams": "Đội nhóm",
+  "calls": "Cuộc gọi",
+  "profile": "Cá nhân",
+  "seen": "Đã xem",
+  "sent": "Đã gửi",
+  "missingAccessToken": "Máy chủ không trả về access token.",
+  "featureNotSupported": "Tính năng chưa được hỗ trợ",
+  "selectMembers": "Chọn thành viên",
+  "searchByNameOrRole": "Tìm theo tên hoặc vai trò...",
+  "teamMembers": "Thành viên đội ngũ ({count})",
+  "@teamMembers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "confirmCreateGroup": "Xác nhận tạo nhóm ({count})",
+  "@confirmCreateGroup": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "startConversation": "Bắt đầu trò chuyện",
+  "activeNow": "Đang hoạt động",
+  "createConversationFailed": "Không tạo được cuộc trò chuyện"
+
 }

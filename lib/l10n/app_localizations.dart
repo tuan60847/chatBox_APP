@@ -383,8 +383,140 @@ abstract class AppLocalizations {
   /// No description provided for @serverError.
   ///
   /// In vi, this message translates to:
-  /// **'Hệ thống đang gặp sự cố, vui lòng thử lại sau!'**
+  /// **'Máy chủ đang gặp sự cố, vui lòng thử lại sau!'**
   String get serverError;
+
+  /// No description provided for @networkConnectionError.
+  ///
+  /// In vi, this message translates to:
+  /// **'Không thể kết nối đến máy chủ, vui lòng thử lại sau!'**
+  String get networkConnectionError;
+
+  /// No description provided for @networkTimeoutError.
+  ///
+  /// In vi, this message translates to:
+  /// **'Kết nối mạng đã hết thời gian chờ, vui lòng kiểm tra lại đường truyền!'**
+  String get networkTimeoutError;
+
+  /// No description provided for @invalidRequest.
+  ///
+  /// In vi, this message translates to:
+  /// **'Dữ liệu yêu cầu không hợp lệ'**
+  String get invalidRequest;
+
+  /// No description provided for @permissionDenied.
+  ///
+  /// In vi, this message translates to:
+  /// **'Bạn không có quyền thực hiện hành động này!'**
+  String get permissionDenied;
+
+  /// No description provided for @dataNotFound.
+  ///
+  /// In vi, this message translates to:
+  /// **'Không tìm thấy dữ liệu yêu cầu!'**
+  String get dataNotFound;
+
+  /// No description provided for @genericError.
+  ///
+  /// In vi, this message translates to:
+  /// **'Đã xảy ra lỗi, vui lòng thử lại sau!'**
+  String get genericError;
+
+  /// No description provided for @teamsComingSoon.
+  ///
+  /// In vi, this message translates to:
+  /// **'Đội nhóm: Đang phát triển'**
+  String get teamsComingSoon;
+
+  /// No description provided for @callsComingSoon.
+  ///
+  /// In vi, this message translates to:
+  /// **'Cuộc gọi: Đang phát triển'**
+  String get callsComingSoon;
+
+  /// No description provided for @teams.
+  ///
+  /// In vi, this message translates to:
+  /// **'Đội nhóm'**
+  String get teams;
+
+  /// No description provided for @calls.
+  ///
+  /// In vi, this message translates to:
+  /// **'Cuộc gọi'**
+  String get calls;
+
+  /// No description provided for @profile.
+  ///
+  /// In vi, this message translates to:
+  /// **'Cá nhân'**
+  String get profile;
+
+  /// No description provided for @seen.
+  ///
+  /// In vi, this message translates to:
+  /// **'Đã xem'**
+  String get seen;
+
+  /// No description provided for @sent.
+  ///
+  /// In vi, this message translates to:
+  /// **'Đã gửi'**
+  String get sent;
+
+  /// No description provided for @missingAccessToken.
+  ///
+  /// In vi, this message translates to:
+  /// **'Máy chủ không trả về access token.'**
+  String get missingAccessToken;
+
+  /// No description provided for @featureNotSupported.
+  ///
+  /// In vi, this message translates to:
+  /// **'Tính năng chưa được hỗ trợ'**
+  String get featureNotSupported;
+
+  /// No description provided for @selectMembers.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chọn thành viên'**
+  String get selectMembers;
+
+  /// No description provided for @searchByNameOrRole.
+  ///
+  /// In vi, this message translates to:
+  /// **'Tìm theo tên hoặc vai trò...'**
+  String get searchByNameOrRole;
+
+  /// No description provided for @teamMembers.
+  ///
+  /// In vi, this message translates to:
+  /// **'Thành viên đội ngũ ({count})'**
+  String teamMembers(int count);
+
+  /// No description provided for @confirmCreateGroup.
+  ///
+  /// In vi, this message translates to:
+  /// **'Xác nhận tạo nhóm ({count})'**
+  String confirmCreateGroup(int count);
+
+  /// No description provided for @startConversation.
+  ///
+  /// In vi, this message translates to:
+  /// **'Bắt đầu trò chuyện'**
+  String get startConversation;
+
+  /// No description provided for @activeNow.
+  ///
+  /// In vi, this message translates to:
+  /// **'Đang hoạt động'**
+  String get activeNow;
+
+  /// No description provided for @createConversationFailed.
+  ///
+  /// In vi, this message translates to:
+  /// **'Không tạo được cuộc trò chuyện'**
+  String get createConversationFailed;
 }
 
 class _AppLocalizationsDelegate
