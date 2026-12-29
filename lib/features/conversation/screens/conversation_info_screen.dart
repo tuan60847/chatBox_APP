@@ -126,7 +126,7 @@ class ConversationInfoScreen extends ConsumerWidget {
                     isOnline: member.isOnline,
                   ),
                   title: Text(member.fullName, style: AppTextStyles.labelLG),
-                  subtitle: Text(member.title, style: AppTextStyles.bodySM),
+                  //subtitle: Text(member.title, style: AppTextStyles.bodySM),
                   trailing: conversation.isGroup && member.isAdmin
                       ? const Chip(label: Text('Trưởng nhóm'))
                       : null,

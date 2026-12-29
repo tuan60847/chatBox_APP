@@ -20,17 +20,49 @@ class ConversationListScreen extends ConsumerWidget {
 
     return Scaffold(
       appBar: AppBar(
-        title: Text(
-          'Tin nhắn',
-          style: AppTextStyles.headlineSM.copyWith(color: AppColors.primary),
+        titleSpacing: 16,
+        title: Row(
+          children: [
+            Container(
+              width: 38,
+              height: 38,
+              decoration: BoxDecoration(
+                color: AppColors.primary,
+                shape: BoxShape.circle,
+              ),
+              child: const Icon(Icons.chat, color: Colors.white, size: 20),
+            ),
+            const SizedBox(width: 10),
+            Text(
+              'Tin nhắn',
+              style: AppTextStyles.headlineSM.copyWith(
+                color: Colors.black,
+                fontWeight: FontWeight.w700,
+              ),
+            ),
+          ],
         ),
         actions: [
           Padding(
             padding: const EdgeInsets.only(right: 12),
             child: FilledButton.icon(
               onPressed: () => context.push('/conversations/new'),
-              icon: const Icon(Icons.edit_square, size: 18),
-              label: const Text('Nhắn mới'),
+              style: FilledButton.styleFrom(
+                backgroundColor: AppColors.primary,
+                foregroundColor: Colors.white,
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(24),
+                ),
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 14,
+                  vertical: 10,
+                ),
+              ),
+              icon: const Icon(Icons.edit_square, size: 17),
+              label: const Text(
+                'Nhắn mới',
+                style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600),
+              ),
             ),
           ),
         ],
@@ -38,12 +70,15 @@ class ConversationListScreen extends ConsumerWidget {
       body: Column(
         children: [
           Padding(
-            padding: const EdgeInsets.fromLTRB(16, 8, 16, 8),
+            padding: const EdgeInsets.fromLTRB(16, 8, 16, 10),
             child: AppSearchField(
               hintText: 'Tìm kiếm tin nhắn, đồng nghiệp...',
               onChanged: ref.read(conversationQueryProvider.notifier).setQuery,
             ),
           ),
+
+          const Divider(height: 1, thickness: 1, color: Color(0xFFEDEDF2)),
+
           Expanded(
             child: AsyncView(
               value: conversations,
@@ -51,6 +86,7 @@ class ConversationListScreen extends ConsumerWidget {
               builder: (list) => list.isEmpty
                   ? const Center(child: Text('Chưa có cuộc trò chuyện'))
                   : ListView.builder(
+                      padding: const EdgeInsets.symmetric(vertical: 4),
                       itemCount: list.length,
                       itemBuilder: (context, index) => ConversationTile(
                         conversation: list[index],

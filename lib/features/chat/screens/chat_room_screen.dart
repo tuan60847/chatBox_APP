@@ -114,6 +114,7 @@ class _ChatRoomScreenState extends ConsumerState<ChatRoomScreen> {
         builder: (data) => Column(
           children: [
             Expanded(child: _MessageList(messages: data.messages)),
+            const Divider(height: 1, thickness: 1, color: Color(0xFFE2E1ED)),
             SafeArea(
               top: false,
               child: Padding(
