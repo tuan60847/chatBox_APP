@@ -26,14 +26,10 @@ class ConversationQuery extends Notifier<String> {
   void setQuery(String value) => state = value;
 }
 
-final filteredConversationsProvider =
-    Provider.autoDispose<AsyncValue<List<ConversationSummary>>>((ref) {
-      final query = ref.watch(conversationQueryProvider).trim().toLowerCase();
-      return ref
-          .watch(conversationListProvider)
-          .whenData(
-            (list) => list
-                .where((c) => c.name.toLowerCase().contains(query))
-                .toList(),
-          );
-    });
+List<ConversationSummary> filterConversations(
+  List<ConversationSummary> list,
+  String query,
+) {
+  final q = query.trim().toLowerCase();
+  return list.where((c) => c.name.toLowerCase().contains(q)).toList();
+}

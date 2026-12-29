@@ -13,7 +13,10 @@ class ConversationListScreen extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final conversations = ref.watch(filteredConversationsProvider);
+    final query = ref.watch(conversationQueryProvider);
+    final conversations = ref
+        .watch(conversationListProvider)
+        .whenData((list) => filterConversations(list, query));
 
     return Scaffold(
       appBar: AppBar(
