@@ -143,7 +143,7 @@ class _ContactCard extends StatelessWidget {
       title: Text(contact.fullName, style: AppTextStyles.titleMD),
       subtitle: Text(
         contact.isOnline
-            ? '${contact.title}\n${AppLocalizations.of(context)!.activeNow}'
+            ? '${AppLocalizations.of(context)!.activeNow}'
             : contact.title,
         style: AppTextStyles.bodySM,
       ),
